@@ -6,3 +6,7 @@ abstract-factory:
 
 builder:
 	go run ./cmd/builder
+
+adapter:
+	go run ./cmd/adapter
+
