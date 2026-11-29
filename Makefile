@@ -10,3 +10,6 @@ builder:
 adapter:
 	go run ./cmd/adapter
 
+bridge:
+	go run ./cmd/bridge
+
