@@ -13,3 +13,6 @@ adapter:
 bridge:
 	go run ./cmd/bridge
 
+composite:
+		go run ./cmd/composite
+
