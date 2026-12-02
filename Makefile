@@ -16,3 +16,12 @@ bridge:
 composite:
 		go run ./cmd/composite
 
+decorator:
+		go run ./cmd/decorator
+
+facade:
+		go run ./cmd/facade
+
+flyweight:
+		go run ./cmd/flyweight
+
