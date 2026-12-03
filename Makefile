@@ -14,14 +14,16 @@ bridge:
 	go run ./cmd/bridge
 
 composite:
-		go run ./cmd/composite
+	go run ./cmd/composite
 
 decorator:
-		go run ./cmd/decorator
+	go run ./cmd/decorator
 
 facade:
-		go run ./cmd/facade
+	go run ./cmd/facade
 
 flyweight:
-		go run ./cmd/flyweight
+	go run ./cmd/flyweight
 
+proxy:
+	go run ./cmd/proxy
