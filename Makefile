@@ -30,3 +30,6 @@ proxy:
 
 chain-of-responsibility:
 	go run ./cmd/chainofresponsibility
+
+command:
+	go run ./cmd/command
