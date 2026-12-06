@@ -39,3 +39,6 @@ iterator:
 
 mediator:
 	go run ./cmd/mediator
+
+memento:
+	go run ./cmd/memento
