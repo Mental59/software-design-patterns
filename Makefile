@@ -27,3 +27,6 @@ flyweight:
 
 proxy:
 	go run ./cmd/proxy
+
+chain-of-responsibility:
+	go run ./cmd/chainofresponsibility
