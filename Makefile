@@ -42,3 +42,6 @@ mediator:
 
 memento:
 	go run ./cmd/memento
+
+observer:
+	go run ./cmd/observer
