@@ -36,3 +36,6 @@ command:
 
 iterator:
 	go run ./cmd/iterator
+
+mediator:
+	go run ./cmd/mediator
