@@ -33,3 +33,6 @@ chain-of-responsibility:
 
 command:
 	go run ./cmd/command
+
+iterator:
+	go run ./cmd/iterator
