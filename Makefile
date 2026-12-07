@@ -54,3 +54,6 @@ strategy:
 
 template-method:
 	go run ./cmd/templatemethod
+
+visitor:
+	go run ./cmd/visitor
