@@ -51,3 +51,6 @@ state:
 
 strategy:
 	go run ./cmd/strategy
+
+template-method:
+	go run ./cmd/templatemethod
