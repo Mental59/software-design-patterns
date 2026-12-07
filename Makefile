@@ -45,3 +45,6 @@ memento:
 
 observer:
 	go run ./cmd/observer
+
+state:
+	go run ./cmd/state
