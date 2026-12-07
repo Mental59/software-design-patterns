@@ -48,3 +48,6 @@ observer:
 
 state:
 	go run ./cmd/state
+
+strategy:
+	go run ./cmd/strategy
